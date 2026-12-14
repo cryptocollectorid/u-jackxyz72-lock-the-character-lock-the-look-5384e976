@@ -1,0 +1,1 @@
+{"description": "Lock the Character, Lock the Look", "engines": {"node": ">=22"}, "keywords": ["makefun", "ai-video", "character-consistency"], "license": "MIT", "name": "u-jackxyz72-lock-the-character-lock-the-look-5384e976", "private": true, "scripts": {"start": "node main.ts"}, "type": "module", "version": "1.0.0"}
